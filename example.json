@@ -1,0 +1,31 @@
+{
+  "fps": 24,
+  "gain_db": -2,
+  "burn": false,
+  "shots": [
+    {
+      "video": "clip.mp4",
+      "start": 0,
+      "frames": 72,
+      "captions": [
+        [
+          2,
+          62,
+          "A new day"
+        ]
+      ]
+    },
+    {
+      "video": "still.png",
+      "frames": 72,
+      "voice": "voice.wav",
+      "captions": [
+        [
+          4,
+          60,
+          "The doors open"
+        ]
+      ]
+    }
+  ]
+}
